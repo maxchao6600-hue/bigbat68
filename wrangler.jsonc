@@ -1,0 +1,10 @@
+{
+  "name": "bigbat68",
+  "compatibility_date": "2026-12-15",
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
