@@ -1,0 +1,13 @@
+node_modules/
+dist/
+audit/
+.pages/
+*.zip
+.env*
+*.log
+assets/knight.webp
+assets/mobile.webp
+assets/logo.webp
+assets/side-logo.webp
+assets/casino-small.webp
+assets/bat.svg
